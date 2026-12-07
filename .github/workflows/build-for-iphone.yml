@@ -16,6 +16,7 @@ on:
         description: Game
         required: true
         type: choice
+        default: harkinianpad
         options:
           - ballpad
           - barrelpad
